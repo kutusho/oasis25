@@ -1,0 +1,9 @@
+.DS_Store
+/oasis_live_25.csv
+oasis_analysis/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
